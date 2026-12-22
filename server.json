@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mercana-ai/mercana",
+  "title": "Mercana",
+  "description": "Search your Mercana workspace and review customer profiles. Enrichment can use paid credits.",
+  "repository": {
+    "url": "https://github.com/mercana-ai/agent-skills",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "remotes": [{"type":"streamable-http","url":"https://api.mercana.so/apps-mcp"}]
+}

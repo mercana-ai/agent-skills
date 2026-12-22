@@ -1,0 +1,22 @@
+{
+  "verified": {
+    "status": "completed",
+    "identity_status": "resolved",
+    "linkedin": { "status": "verified", "organization": "Example Studio" }
+  },
+  "candidate": {
+    "status": "completed",
+    "identity_status": "resolved",
+    "linkedin": { "status": "candidate", "organization": "Example Studio" }
+  },
+  "no_match": {
+    "status": "completed",
+    "identity_status": "no_match",
+    "linkedin": { "status": "skipped_no_identity" }
+  },
+  "queued": {
+    "status": "queued",
+    "identity_status": "resolved",
+    "job_id": "demo_job_001"
+  }
+}
